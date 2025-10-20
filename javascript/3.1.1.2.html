@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    nhap so tien  :  <input type="text" id = "sotien" value =""><br>
+    nhap lai suat : <input type="text" id = "lai" value=""> <br>
+    nhap so nam : <input type = "text" id = "nam" value=""><br>
+
+    <button value="submit" onclick="oke()">SUBMIT</button>
+
+    <script>
+        function oke(){
+            let money = parseFloat(document.getElementById('sotien'.value));
+            let laisuatt = parseFloat(document.getElementById('lai'.value));
+            let year = parseFloat(document.getElementById('nam'.value));
+            let tongtien = money +laisuatt*year;
+            document.write("tong tien la : " + tongtien);
+
+        }
+    </script>
+</body>
+</html>

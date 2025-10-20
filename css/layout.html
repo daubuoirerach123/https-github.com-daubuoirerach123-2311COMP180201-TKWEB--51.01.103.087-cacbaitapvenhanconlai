@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .layout{
+            border: 5px solid red;
+            display: grid;
+        }
+        .header{
+                
+            background-color: greenyellow;
+            height: 50px;
+        }
+        .navigation{
+            background-color: black;
+            height: 50px;
+            
+            
+
+        }
+        .navigation li{
+            list-style: none;
+            float: left;
+            
+            
+        }
+        .navigation li a{
+            text-decoration: none;
+            color: white;
+            padding: 0px 20px;
+            line-height: 25px;
+            display: block;
+            
+            
+        }
+        .navigation li a:hover{
+            background-color: blueviolet;
+            color: white;
+            border-bottom: solid red;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 20% 80%;
+        }
+        .content1{
+            background-color: blue;
+            height: 450px;
+        }
+        .content2{
+            background-color: pink;
+            
+        }
+        .content3{
+            background-color: red;
+            height: 50px;
+        }
+        .footer{
+            background-color: violet;
+            height: 50px;
+        }
+        
+    </style>
+</head>
+<body>
+ <div class = "layout">
+    <div class = "header">
+        
+        
+    </div>
+    <div class = navigation>
+        <ul >
+            <li><a  href="trangchu.html">trang chu</a></li>
+            <li><a  href="gioithieu.html">gioi thieu</a></li>
+            <li><a  href="#">du an</a></li>
+            <li><a  href ="#">san pham</a></li>
+            <li><a  href="#">dich vu</a></li>
+            <li><a  href="#">tin tuc</a></li>
+            
+
+        </ul>
+    </div>
+    
+    <div class = "container">
+        <div class = "content1">
+
+        </div>
+        <div class = "content2">
+            <div class = "content3"></div>
+
+        </div>
+        
+    </div>
+
+    <div class = "footer" ></div>
+    </div>
+</body>
+</html>

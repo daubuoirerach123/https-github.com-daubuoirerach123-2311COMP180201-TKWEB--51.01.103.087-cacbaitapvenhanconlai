@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function xemgia(){
+            let sp = document.getElementById('tenqua').value;
+            switch(sp){
+                case 'Ổi':
+                    document.getElementById('result').innerHTML = "20k / kg";
+                    break;
+                case 'Dưa hấu':
+                    document.getElementById('result').innerHTML = "50k / kg";
+                    break;
+                case 'Táo':
+                    document.getElementById('result').innerHTML = "30k / kg";
+                    break;
+                case 'Cam':
+                    document.getElementById('result').innerHTML = "10k / kg";
+                    break;
+                default:
+                    document.getElementById('result').innerHTML = "KHONG CO SAN PHAM";
+            }
+        }
+
+    </script>
+    <h1>Giá hoa quả</h1>
+    <input type="text" id="tenqua" value="">
+    <button onclick=xemgia() >Xem giá</button>
+    <div id="result"></div>
+</body>
+</html>

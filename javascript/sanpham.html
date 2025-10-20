@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Các sản phẩm</h1> 
+    <p id = "ds"></p>
+    
+    <button id = 'add' onclick=add()>Thêm</button>
+    <button id = 'fix' onclick=fix()>Sửa</button>
+    <button id = 'delete' onclick=deletee()>Xóa</button>
+    <script>
+        var danhsach = ['banh', 'sua' , 'duong'];
+        console.log(danhsach);
+        function show(){
+            let s ="";
+            for(var i = 0; i < danhsach.length ; i++){
+                s =s +(i+1)+"." +  danhsach[i] + '<br>' ;
+               console.log(danhsach[i]);
+
+            }
+            return s;
+            
+        }
+         function add() {
+        var spmoi = prompt("Nhap vao san pham moi");
+        danhsach.push(spmoi);
+        document.getElementById('ds').innerHTML = show();
+        }
+
+        function edit() {
+            var vitri = prompt("Nhap vao vi tri can xoa");
+            var newname = prompt("Nhap vao ten cua san pham can sua");
+            danhsach[vitri - 1] = newname;
+            document.getElementById('ds').innerHTML = show();
+        }
+
+        function deletee() {
+            var vitri = prompt("Nhap vao vi tri can xoa");
+            danhsach.splice(vitri - 1, 1);
+            document.getElementById('ds').innerHTML = show();
+        }
+                console.log(show());
+                document.getElementById("ds").innerHTML = show();
+                
+    </script>
+    
+
+</body>
+</html>
